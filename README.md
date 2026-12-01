@@ -30,34 +30,41 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
+      <img src="img/fixpick.png" width="100%" alt="고정콕 메인 화면" /><br /><br />
       <img src="https://img.shields.io/badge/%EA%B3%A0%EC%A0%95%EC%BD%95-a9d3ec?style=for-the-badge" height="44" /><br />
       <sub>팀 프로젝트</sub><br />
       흩어진 구독·고정지출을 한곳에서 관리하는 웹 서비스<br />
-      <sub>Figma · React · Supabase</sub><br />
-      <a href="https://fixpick-beta.vercel.app/">자세히 보기 →</a>
+      <sub>Figma · React · Supabase</sub><br /><br />
+      <a href="https://www.figma.com/design/StVcBdyeFNv2GwSX7cF9GO/%EA%B3%A0%EC%A0%95%EC%BD%95?node-id=155-2&p=f&t=2m9piXzo4rAg1Sf6-0"><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /></a>
+      <a href="https://fixpick-beta.vercel.app/"><img src="https://img.shields.io/badge/%EC%82%AC%EC%9D%B4%ED%8A%B8-2c2c2c?style=flat-square" /></a>
     </td>
     <td align="center" width="50%">
+      <img src="img/caring.png" width="100%" alt="돌하루팡 메인 화면" /><br /><br />
       <img src="https://img.shields.io/badge/%EB%8F%8C%ED%95%98%EB%A3%A8%ED%8C%A1-f9b97a?style=for-the-badge" height="44" /><br />
       <sub>팀 프로젝트</sub><br />
       제주 렌트카 가격비교 사이트 리뉴얼<br />
-      <sub>HTML · CSS · JavaScript</sub><br />
-      <a href="https://nahj272.github.io/caring/">자세히 보기 →</a>
+      <sub>HTML · CSS · JavaScript</sub><br /><br />
+      <a href="https://www.figma.com/design/E0VfcgChL1fyY1z6gJe4W7/%EB%8F%8C%ED%95%98%EB%A3%A8%ED%8C%A1-%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=0-1&p=f&t=jTO7jj1Zwlo00WxH-0"><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /></a>
+      <a href="https://nahj272.github.io/caring/"><img src="https://img.shields.io/badge/%EC%82%AC%EC%9D%B4%ED%8A%B8-2c2c2c?style=flat-square" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src="img/cupnote.png" height="120" alt="cupnote 아이콘" /><br /><br />
       <img src="https://img.shields.io/badge/cupnote-d9b48f?style=for-the-badge" height="44" /><br />
       <sub>개인 프로젝트</sub><br />
-      생활 반경 카페를 추천하고, 커피 기록으로 취향까지 분석하는 서비스<br />
-      <sub>Figma · React · Supabase</sub><br />
-      <a href="#">자세히 보기 →</a>
+      생활 반경 카페를 추천하고,<br />커피 기록으로 취향까지 분석하는 서비스<br />
+      <sub>Figma · React · Supabase</sub><br /><br />
+      <a href="https://www.figma.com/design/5o475eh9OMRdx1pEKmAYai/cup-note?node-id=0-1&p=f&t=2m9piXzo4rAg1Sf6-0"><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /></a>
     </td>
     <td align="center" width="50%">
+      <img src="img/coffee-rush.png" height="120" alt="커피 러시 아이콘" /><br /><br />
       <img src="https://img.shields.io/badge/COFFEE_RUSH-ffe08a?style=for-the-badge" height="44" /><br />
       <sub>개인 프로젝트</sub><br />
-      번거로운 보드게임 세팅과 점수 계산을 쉽게 해 주는 웹게임<br />
-      <sub>웹 기획 · UX/UI</sub><br />
-      <a href="https://nahj272.github.io/coffee_rush/">자세히 보기 →</a>
+      번거로운 보드게임 세팅과<br />점수 계산을 쉽게 해 주는 웹게임<br />
+      <sub>웹 기획 · UX/UI</sub><br /><br />
+      <a href="https://www.figma.com/design/5KxYAFaLB8HxwhSLioe6R7/%EC%BB%A4%ED%94%BC%EB%9F%AC%EC%8B%9C?node-id=0-1&t=LZWytRlBCoNDQbNH-0"><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /></a>
+      <a href="https://nahj272.github.io/coffee_rush/"><img src="https://img.shields.io/badge/%EC%82%AC%EC%9D%B4%ED%8A%B8-2c2c2c?style=flat-square" /></a>
     </td>
   </tr>
 </table>
@@ -68,7 +75,11 @@
 <h3 align="center">✏️ How I Design</h3>
 
 <p align="center">
-  사용자 리서치 → 정보 구조 → 화면 흐름 설계 → UI 디자인 → React 구현
+  <img src="https://img.shields.io/badge/%EC%82%AC%EC%9A%A9%EC%9E%90%20%EB%A6%AC%EC%84%9C%EC%B9%98-2c2c2c?style=flat-square" /> →
+  <img src="https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%20%EA%B5%AC%EC%A1%B0-2c2c2c?style=flat-square" /> →
+  <img src="https://img.shields.io/badge/%ED%99%94%EB%A9%B4%20%ED%9D%90%EB%A6%84%20%EC%84%A4%EA%B3%84-2c2c2c?style=flat-square" /> →
+  <img src="https://img.shields.io/badge/UI%20%EB%94%94%EC%9E%90%EC%9D%B8-2c2c2c?style=flat-square" /> →
+  <img src="https://img.shields.io/badge/React%20%EA%B5%AC%ED%98%84-e4675b?style=flat-square" />
 </p>
 
 ---
