@@ -31,7 +31,7 @@
 <br />
 
 <!-- 디자인 바로가기: 포트폴리오에서 넘어온 분이 디자인 파일을 바로 열 수 있게 -->
-<p align="center"><sub>디자인 바로가기</sub></p>
+<h3 align="center"><sub>디자인(피그마) 바로가기</sub></h3>
 <p align="center">
   <a href="https://www.figma.com/design/StVcBdyeFNv2GwSX7cF9GO/%EA%B3%A0%EC%A0%95%EC%BD%95?node-id=155-2&p=f&t=2m9piXzo4rAg1Sf6-0">고정콕</a> &nbsp;·&nbsp; <a href="https://www.figma.com/design/E0VfcgChL1fyY1z6gJe4W7/%EB%8F%8C%ED%95%98%EB%A3%A8%ED%8C%A1-%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=0-1&p=f&t=jTO7jj1Zwlo00WxH-0">돌하루팡</a> &nbsp;·&nbsp; <a href="https://www.figma.com/design/5o475eh9OMRdx1pEKmAYai/cup-note?node-id=0-1&p=f&t=2m9piXzo4rAg1Sf6-0">cupnote</a> &nbsp;·&nbsp; <a href="https://www.figma.com/design/5KxYAFaLB8HxwhSLioe6R7/%EC%BB%A4%ED%94%BC%EB%9F%AC%EC%8B%9C?node-id=0-1&t=LZWytRlBCoNDQbNH-0">COFFEE RUSH</a>
 </p>
@@ -98,7 +98,7 @@
 </p>
 <p align="center">번거로운 보드게임 세팅과 점수 계산을 쉽게 해 주는 웹게임</p>
 <p align="center">
-  <a href="https://github.com/nahj272/coffee_rush#readme"><img src="img/coffee-rush.png" width="85%" alt="커피 러시 게임 준비 화면 (누르면 프로젝트 README로 이동)" /></a>
+  <a href="https://github.com/nahj272/coffee_rush#readme"><img src="img/coffee-rush.png" width="85%" alt="커피 러시 게임 시작 화면 (누르면 프로젝트 README로 이동)" /></a>
 </p>
 <p align="center">
   <a href="https://www.figma.com/design/5KxYAFaLB8HxwhSLioe6R7/%EC%BB%A4%ED%94%BC%EB%9F%AC%EC%8B%9C?node-id=0-1&t=LZWytRlBCoNDQbNH-0"><img src="https://img.shields.io/badge/Figma%20%E2%86%97-F24E1E?style=flat-square&logo=figma&logoColor=white" /></a>
