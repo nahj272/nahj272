@@ -17,7 +17,7 @@
 <br />
 
 <!-- 소개 -->
-<h3 align="center">👋 About</h3>
+<h3 align="center">👩🏻‍🎨 About</h3>
 
 <p align="center">
 <b>서비스업 10년 동안</b> 손님이 망설이는 순간을 가장 가까이서 봤어요.<br />
